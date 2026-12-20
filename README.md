@@ -1,5 +1,7 @@
 # LingoForge
 
+**Español** · [English](README.en.md) · [Descargar](https://github.com/bkngraff/LingoForge/releases/latest)
+
 LingoForge es una aplicación gratuita de escritorio para preparar, revisar y exportar traducciones de juegos en Windows. Trabaja con catálogos CSV compatibles y con perfiles de localización admitidos. El original se conserva: el editor exporta una copia revisada.
 
 ## Empezar
