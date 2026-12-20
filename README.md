@@ -31,3 +31,10 @@ Desde la carpeta del proyecto, ejecutá `EJECUTAR_PRUEBAS.bat`, o `py -3 -m unit
 ## Licencia
 
 Código de LingoForge bajo la licencia [MIT](LICENSE). Está permitido usarlo, estudiarlo, modificarlo y redistribuirlo con el aviso de licencia. Las dependencias, juegos y sus recursos conservan sus propios derechos. LingoForge no está afiliado a los desarrolladores de los juegos ni a los proveedores externos.
+
+
+## Ollama: liberar memoria después de traducir
+
+No hace falta cerrar Ollama. LingoForge mantiene el modelo en memoria mientras procesa el lote y solicita su descarga al terminar o fallar si el modelo se cargó desde esta sesión y usa el servidor local predeterminado. Si el modelo ya estaba cargado, el servidor es remoto o el estado no se pudo confirmar, lo deja intacto.
+
+Antes de abrir un juego, podés verificarlo con `ollama ps`. Si el modelo sigue cargado y no lo necesitás en otra aplicación, ejecutá `ollama stop NOMBRE_DEL_MODELO`. Eso no borra el modelo ni desinstala Ollama. [Documentación de Ollama](https://docs.ollama.com/faq).
