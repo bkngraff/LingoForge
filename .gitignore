@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+*.log
+*.bak
+*.zip
+*.pak
+*.ucas
+*.utoc
+*.locres
+profiles/
+proof/
+work/
+outputs/

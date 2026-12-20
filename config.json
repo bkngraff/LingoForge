@@ -1,0 +1,21 @@
+{
+  "proveedor": "ollama",
+  "url_ollama": "http://localhost:11434",
+  "modelo": "translategemma:4b",
+  "idioma_origen": "English",
+  "codigo_idioma_origen": "en",
+  "idioma_destino": "Spanish",
+  "codigo_idioma_destino": "es-MX",
+  "reintentos_maximos": 3,
+  "tiempo_espera_segundos": 120,
+  "temperatura": 0.0,
+  "semilla": 42,
+  "pausa_entre_reintentos_segundos": 1.0,
+  "mantener_modelo_cargado": "30m",
+  "proporcion_maxima_longitud": 4.0,
+  "instruccion_estricta_desde_el_primer_intento": false,
+  "omitir_textos_sin_palabras": true,
+  "retraducir_filas_ya_traducidas": false,
+  "patrones_extra_a_proteger": [],
+  "fallos_consecutivos_maximos": 3
+}
